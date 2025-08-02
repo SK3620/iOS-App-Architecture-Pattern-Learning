@@ -27,6 +27,7 @@
 		83FE8FB52E3DF98F00662B93 /* iosArchitecturePatternLearning.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iosArchitecturePatternLearning.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		83FE8FCB2E3DF99100662B93 /* iosArchitecturePatternLearningTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iosArchitecturePatternLearningTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		83FE8FD52E3DF99100662B93 /* iosArchitecturePatternLearningUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iosArchitecturePatternLearningUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		83FE8FFF2E3E01C600662B93 /* MyPlayground.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = MyPlayground.playground; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -88,6 +89,7 @@
 		83FE8FAC2E3DF98F00662B93 = {
 			isa = PBXGroup;
 			children = (
+				83FE8FFF2E3E01C600662B93 /* MyPlayground.playground */,
 				83FE8FB72E3DF98F00662B93 /* iosArchitecturePatternLearning */,
 				83FE8FCE2E3DF99100662B93 /* iosArchitecturePatternLearningTests */,
 				83FE8FD82E3DF99100662B93 /* iosArchitecturePatternLearningUITests */,
